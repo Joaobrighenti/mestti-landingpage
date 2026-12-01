@@ -1141,9 +1141,9 @@ body[data-page="inicio"] .hv-hero-lead { color: var(--paper-soft) !important; }
 .hv-hero-kicker::before { content: ""; width: 9px; height: 9px; background: #ffc21a; outline: 1.5px solid var(--paper-ink, #0d1b2a); outline-offset: 0; }
 body[data-page="inicio"] .hv-window--hero3d { box-shadow: 0 30px 60px rgba(13, 27, 42, .18); }
 body[data-page="inicio"] .hv-hero .hv-clients-label { color: var(--paper-soft); }
-body[data-page="inicio"] .hv-hero .hv-clients-logos img { filter: brightness(0); opacity: .5; }
-body[data-page="inicio"] .hv-hero .hv-clients-logos img:hover { opacity: .8; }
-body[data-page="inicio"] .hv-hero .hv-clients-logos .hv-client-logo--color img { filter: none; opacity: 1; }
+body[data-page="inicio"] .hv-hero .hv-clients-logos img { opacity: 1; }
+body[data-page="inicio"] .hv-hero .hv-clients-logos .hv-client-logo--monochrome img { filter: brightness(0); opacity: .5; }
+body[data-page="inicio"] .hv-hero .hv-clients-logos .hv-client-logo--monochrome img:hover { opacity: .8; }
 @media (max-width: 720px) {
     .hv-hero-kicker { font-size: .7rem; }
 }
