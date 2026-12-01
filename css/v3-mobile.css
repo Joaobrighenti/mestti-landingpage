@@ -65,9 +65,7 @@
     .hv-clients-logos { display: flex !important; flex-wrap: nowrap !important; width: max-content !important; gap: 40px !important; align-items: center; }
     .hv-clients-logos .is-copy { display: block; }
     .hv-clients-logos img { height: 26px; width: auto; max-width: none; }
-    .hv-clients-logos li:nth-child(7n+1) img { height: 34px; }
-    .hv-clients-logos li:nth-child(7n+4) img { height: 34px; }
-    .hv-clients-logos li:nth-child(7n+7) img { height: 20px; }
+    .hv-clients-logos .hv-client-logo--tall img { height: 34px; }
     html.hv-motion .hv-clients-logos { animation: hv-marquee 32s linear infinite; }
 
     /* 03 Vídeo: de ponta a ponta, para render o máximo da tela */

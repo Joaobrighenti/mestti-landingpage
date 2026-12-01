@@ -1454,17 +1454,19 @@ const HERO_CLIENT_LOGOS = [
     { src: 'images/logos_clientes/png-dark/phoenix.png', fallback: 'images/logos_clientes/phoenix.svg', alt: 'Cliente Phoenix' },
     { src: 'images/logos_clientes/png-dark/nicopel.png', fallback: 'images/logos_clientes/nicopel.svg', alt: 'Cliente Nicopel', className: 'hero-client-logo--nicopel' },
     { src: 'images/logos_clientes/png-dark/brighentti.png', fallback: 'images/logos_clientes/brighentti.svg', alt: 'Cliente Brighentti', className: 'hero-client-logo--brighentti' },
-    { src: 'images/logos_clientes/png-dark/acoforte.png', fallback: 'images/logos_clientes/acoforte.svg', alt: 'Cliente Acoforte' },
     { src: 'images/logos_clientes/png-dark/continental.png', fallback: 'images/logos_clientes/continental.svg', alt: 'Cliente Continental', className: 'hero-client-logo--lg' },
     { src: 'images/logos_clientes/png-dark/injetplast.png', fallback: 'images/logos_clientes/injetplast.svg', alt: 'Cliente Injetplast', className: 'hero-client-logo--lg' },
-    { src: 'images/logos_clientes/png-dark/metaltech.png', fallback: 'images/logos_clientes/metaltech.svg', alt: 'Cliente Metaltech', className: 'hero-client-logo--lg' }
+    { src: '/images/logos_clientes/pevesul.webp', alt: 'Cliente Pevesul' },
+    { src: '/images/logos_clientes/rede-oba.webp', alt: 'Cliente Rede Oba' },
+    { src: '/images/logos_clientes/kicapacho.webp', alt: 'Cliente Kicapacho' }
 ];
 
 function buildHeroClientLogosMarkup(includeAlt) {
     return HERO_CLIENT_LOGOS.map(({ src, fallback, alt, className }) => {
         const extraClass = className ? ` ${className}` : '';
         const altText = includeAlt ? alt : '';
-        return `<div class="hero-client-logo hero-client-logo--sharp${extraClass}"><img src="${src}" data-fallback="${fallback}" alt="${altText}" loading="eager" decoding="async"></div>`;
+        const fallbackAttribute = fallback ? ` data-fallback="${fallback}"` : '';
+        return `<div class="hero-client-logo hero-client-logo--sharp${extraClass}"><img src="${src}"${fallbackAttribute} alt="${altText}" loading="eager" decoding="async"></div>`;
     }).join('');
 }
 
