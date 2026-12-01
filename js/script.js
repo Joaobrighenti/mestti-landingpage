@@ -1457,7 +1457,7 @@ const HERO_CLIENT_LOGOS = [
     { src: 'images/logos_clientes/png-dark/continental.png', fallback: 'images/logos_clientes/continental.svg', alt: 'Cliente Continental', className: 'hero-client-logo--lg' },
     { src: 'images/logos_clientes/png-dark/injetplast.png', fallback: 'images/logos_clientes/injetplast.svg', alt: 'Cliente Injetplast', className: 'hero-client-logo--lg' },
     { src: '/images/logos_clientes/pevesul.webp', alt: 'Cliente Pevesul' },
-    { src: '/images/logos_clientes/rede-oba.webp', alt: 'Cliente Rede Oba' },
+    { src: '/images/logos_clientes/plastorq.webp', alt: 'Cliente Plastorq' },
     { src: '/images/logos_clientes/kicapacho.webp', alt: 'Cliente Kicapacho' }
 ];
 
